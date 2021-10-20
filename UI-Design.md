@@ -13,7 +13,7 @@
 
 
 ## Dog Walker Page
-<img width="500" alt="dog_walker_page" src="https://user-images.githubusercontent.com/29108753/138132726-a2ce7e2a-fe2a-4f6a-a4cd-8f9623b94c10.png">
+<img width="500" alt="dog_walker_page" src="https://user-images.githubusercontent.com/29108753/138134219-3ec1055d-dfb6-4e7e-9778-4ecce7053242.png">
 
 
 ## Client: My Page (My Info)
