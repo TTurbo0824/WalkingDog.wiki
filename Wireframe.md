@@ -2,10 +2,11 @@
 <img width="500" alt="landing_page" src="https://user-images.githubusercontent.com/29108753/138541247-10e7ac65-1678-4817-b17f-c5c204a16614.png">
 
 ## Login Modal
-<img width="350" alt="login" src="https://user-images.githubusercontent.com/29108753/138541248-9be77554-2144-415a-80d6-6fe8ec3cb55d.png">
+<img width="350" alt="signup" src="https://user-images.githubusercontent.com/29108753/138541250-c02474ea-4c88-41e1-92ad-0c895ec8d56d.png">
+
 
 ## Signup Modal
-<img width="350" alt="signup" src="https://user-images.githubusercontent.com/29108753/138541250-c02474ea-4c88-41e1-92ad-0c895ec8d56d.png">
+<img width="350" alt="login" src="https://user-images.githubusercontent.com/29108753/138541248-9be77554-2144-415a-80d6-6fe8ec3cb55d.png">
 
 
 ## Main Page
